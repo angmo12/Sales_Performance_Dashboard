@@ -23,13 +23,16 @@ This project is an interactive Power BI dashboard designed to analyze sales perf
 ## Dashboard Preview
 
 ### Overview
-(Add the Overview screenshot here after uploading to GitHub.)
+
+![Overview](Dashboard-overview.png)
 
 ### Month-over-Month Analysis
-(Add the MoM screenshot here after uploading to GitHub.)
+
+![MoM](mom-analysis.png)
 
 ### Quarter-over-Quarter Analysis
-(Add the QoQ screenshot here after uploading to GitHub.)
+
+![QoQ](qoq-analysis.png)
 
 ## Learning Outcomes
 
