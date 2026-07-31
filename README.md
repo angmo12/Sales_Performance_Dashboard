@@ -96,4 +96,4 @@ This dashboard helps users:
 - Dashboard-overview.png – Dashboard Screenshot
 - mom-analysis.png – Month-over-Month Analysis
 - qoq-analysis.png – Quarter-over-Quarter Analysis
-- README.md – Project Documentatio
+- README.md – Project Documentation
