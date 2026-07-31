@@ -23,7 +23,6 @@ This dashboard was built using:
 - 📊 Power BI Desktop
 - 📂 Power Query (Data Cleaning & Transformation)
 - 📈 DAX (Measures & Calculations)
-- 🔗 Data Modeling
 - 📁 PBIX File
 - 🖼️ PNG Screenshots
 
