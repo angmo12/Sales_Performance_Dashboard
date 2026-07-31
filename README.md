@@ -1,44 +1,100 @@
-# Sales Performance Dashboard
+# 📊 Sales Performance Dashboard
 
-## Project Overview
+## 1. Project Title
 
-This project is an interactive Power BI dashboard designed to analyze sales performance across different countries, products, and time periods. It provides key business insights using interactive visualizations and DAX measures.
+*Sales Performance Dashboard*
 
-## Key Features
+An interactive Power BI dashboard created to analyze sales performance and visualize important business insights.
 
-- Interactive KPI cards for Revenue and Gross Profit.
-- Country-wise sales performance analysis.
-- Product performance analysis.
-- Month-over-Month (MoM) Growth Analysis.
-- Quarter-over-Quarter (QoQ) Growth Analysis.
-- Interactive slicers for Year, Month, and Country.
+---
 
-## Tools & Technologies
+## 2. Project Description
 
-- Power BI
-- DAX
-- Data Modeling
-- Data Visualization
+This project analyzes sales data and presents important business information in an easy-to-understand dashboard.
 
-## Dashboard Preview
+The dashboard allows users to explore sales performance using interactive charts, KPIs, and filters.
 
-### Overview
+---
 
-![Overview](Dashboard-overview.png)
+## 3. Tech Stack
+
+This dashboard was built using:
+
+- 📊 Power BI Desktop
+- 📂 Power Query (Data Cleaning & Transformation)
+- 📈 DAX (Measures & Calculations)
+- 🔗 Data Modeling
+- 📁 PBIX File
+- 🖼️ PNG Screenshots
+
+---
+
+## 4. Data Source
+
+- Sample Sales Dataset
+- Cleaned and transformed before creating the dashboard.
+
+---
+
+## 5. Features / Highlights
+
+### Business Problem
+
+Businesses need an easy way to monitor sales performance and understand business trends from large amounts of sales data.
+
+### Goal of the Dashboard
+
+The goal of this dashboard is to help users:
+
+- Monitor sales performance
+- Compare sales across different periods
+- Analyze business trends
+- Support better business decisions
+
+### Dashboard Highlights
+
+The dashboard includes:
+
+- 📌 Sales KPIs
+- 📅 Month-over-Month (MoM) Analysis
+- 📆 Quarter-over-Quarter (QoQ) Analysis
+- 📊 Revenue & Profit Analysis
+- 🎛️ Interactive Filters
+- 📈 Data Visualization
+
+---
+
+## 6. Business Insights
+
+This dashboard helps users:
+
+- Identify sales trends over time.
+- Compare monthly and quarterly performance.
+- Monitor revenue and profit.
+- Make data-driven business decisions.
+
+---
+
+## 7. Dashboard Preview
+
+### Dashboard Overview
+
+![Dashboard Overview](Dashboard-overview.png)
 
 ### Month-over-Month Analysis
 
-![MoM](mom-analysis.png)
+![MoM Analysis](mom-analysis.png)
 
 ### Quarter-over-Quarter Analysis
 
-![QoQ](qoq-analysis.png)
+![QoQ Analysis](qoq-analysis.png)
 
-## Learning Outcomes
+---
 
-Through this project, I strengthened my skills in:
-- Building interactive dashboards
-- Writing DAX measures
-- Creating business reports
-- Analyzing sales trends
-- Designing clear data visualizations
+## 8. Project Files
+
+- Sales_Performance_Dashboard.pbix – Power BI Dashboard
+- Dashboard-overview.png – Dashboard Screenshot
+- mom-analysis.png – Month-over-Month Analysis
+- qoq-analysis.png – Quarter-over-Quarter Analysis
+- README.md – Project Documentatio
